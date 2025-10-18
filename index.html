@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width">
+  <title>Register</title>
+  <link href="style.css" rel="stylesheet" type="text/css" />
+  <script src="https://kit.fontawesome.com/f7a94342d9.js" crossorigin="anonymous"></script>
+</head>
+
+<body>
+
+  <div class="container">
+    <div class="form-box">
+      <h1>Register</h1>
+      <form>
+        <div class="input-group">
+          <div class="input-field">
+            <i class="fa-solid fa-user"></i>
+            <input type="text" placeholder="Enter Username" id="user-name" onkeyup="validateName()">
+            <span id="name_error"></span>
+          </div>
+          <div class="input-field">
+            <i class="fa-solid fa-envelope"></i>
+            <input type="email" placeholder="Enter Email Address" id="email-address" onkeyup="validateEmail()">
+            <span id="email_error"></span>
+          </div>
+          <div class="input-field">
+            <i class="fa-solid fa-lock"></i>
+            <input type="password" placeholder="Enter Password" id="password" onkeyup="validatePassword()">
+            <span id="psw_error"></span>
+          </div>
+          <p>Forgotten Password? <a href="forgot-password.html">Click here!</a></p>
+        </div>
+          <button type="button" onclick="return validateForm()">Register</button>
+          <span id="submit_error"></span>
+      </form>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
